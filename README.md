@@ -50,14 +50,6 @@
 
 ---
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=k-onyx&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
----
-
 <p align="center">
   <b>Think. Build. Evolve.</b>
   <br />
